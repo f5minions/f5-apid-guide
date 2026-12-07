@@ -7,7 +7,7 @@ LAD 서버는 BIG-IP로부터 액세스/요청 로그를 수집하는 Syslog 수
 - **NIC1**: BIG-IP 관리(MGMT) 네트워크에 연결
 - **NIC2**: BIG-IP Self-IP 백엔드 네트워크에 연결 (Data Int)
 
-```{figure} ../_static/images/lab/01-architecture.png
+```{figure}
 :alt: BIG-IP와 LAD 서버의 네트워크 구성도
 :width: 90%
 
@@ -20,19 +20,17 @@ LAD 서버는 BIG-IP로부터 액세스/요청 로그를 수집하는 Syslog 수
 2. 설치 폴더로 이동합니다.
 
    ```bash
-   cd /home/ubuntu/LAD_RELEASE-v1.1.1
+   cd /home/ubuntu/LAD_RELEASE-v1.3.0
    ```
 
    ```{tip}
    버전이 업데이트되면 폴더명이 바뀔 수 있습니다. `ls /home/ubuntu`로 확인한 뒤 **가장 최신 버전 폴더**를 선택하십시오.
    ```
-
 3. 설치 스크립트를 실행합니다.
 
    ```bash
    ./install_local.sh
    ```
-
 4. 모든 설정은 기본값을 사용합니다. 프롬프트마다 **Enter** 키만 누르면 됩니다.
 5. 설치가 완전히 끝날 때까지 기다립니다. 완료되면 다음과 같이 환경 정보가 출력됩니다.
 
@@ -52,7 +50,7 @@ LAD 서버는 BIG-IP로부터 액세스/요청 로그를 수집하는 Syslog 수
 2. `admin` / `admin`으로 로그인합니다.
 3. 비밀번호 변경 화면이 나타나면 `F5twister$2026`으로 변경한 뒤 다시 로그인합니다.
 
-```{figure} ../_static/images/lab/02-console-first-login.png
+```{figure}
 :alt: 최초 로그인 후 비어 있는 LAD 대시보드
 :width: 100%
 
